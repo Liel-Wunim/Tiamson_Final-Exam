@@ -58,6 +58,18 @@ export default function CourseCard({ id, code, title, units, lessons }: CourseCa
         <button
           type="button"
           className="lesson-button"
+          aria-label={`View ${title} lessons`}
+          onClick={() => {
+            setSlideIndex(0);
+            setIsGameOpen(false);
+            setIsLessonOpen(true);
+          }}
+        >
+          View Lessons
+        </button>
+        <button
+          type="button"
+          className="lesson-button play-bloxx-button"
           aria-label={`Play Bloxx with ${title} lessons`}
           onClick={() => {
             setSlideIndex(0);

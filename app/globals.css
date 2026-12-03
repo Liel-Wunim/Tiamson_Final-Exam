@@ -488,6 +488,8 @@ button { -webkit-tap-highlight-color: transparent; }
 
 .course-actions {
   display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   justify-content: flex-end;
   margin: auto 0 5px;
 }
@@ -502,6 +504,12 @@ button { -webkit-tap-highlight-color: transparent; }
   cursor: pointer;
   font-size: 9px;
   font-weight: 700;
+}
+
+.lesson-button.play-bloxx-button {
+  border-color: var(--button-border);
+  background: var(--yellow);
+  color: var(--button-text);
 }
 
 .enrollment-button {
